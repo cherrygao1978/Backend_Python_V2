@@ -1,0 +1,138 @@
+{
+  "task_id": "2326e93e5ccf",
+  "source_name": "0214M0005A_ZEEKR_J6M_Label_layout_for_SOP_20250424.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/2326e93e5ccf/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 1512,
+          "y1": 89,
+          "x2": 1914,
+          "y2": 709,
+          "width": 402,
+          "height": 620
+        },
+        {
+          "id": 2,
+          "x1": 20,
+          "y1": 117,
+          "x2": 92,
+          "y2": 470,
+          "width": 72,
+          "height": 353
+        },
+        {
+          "id": 3,
+          "x1": 132,
+          "y1": 213,
+          "x2": 950,
+          "y2": 1308,
+          "width": 818,
+          "height": 1095
+        },
+        {
+          "id": 4,
+          "x1": 20,
+          "y1": 921,
+          "x2": 91,
+          "y2": 1341,
+          "width": 71,
+          "height": 420
+        },
+        {
+          "id": 5,
+          "x1": 1066,
+          "y1": 1106,
+          "x2": 1930,
+          "y2": 1355,
+          "width": 864,
+          "height": 249
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 1512,
+            "y1": 89,
+            "x2": 1914,
+            "y2": 709,
+            "width": 402,
+            "height": 620
+          },
+          "url": "/api/PDFSplit/tasks/2326e93e5ccf/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 20,
+            "y1": 117,
+            "x2": 92,
+            "y2": 470,
+            "width": 72,
+            "height": 353
+          },
+          "url": "/api/PDFSplit/tasks/2326e93e5ccf/crops/page_1/crop_02.png"
+        },
+        {
+          "id": 3,
+          "filename": "crop_03.png",
+          "page": 1,
+          "region": {
+            "x1": 132,
+            "y1": 213,
+            "x2": 950,
+            "y2": 1308,
+            "width": 818,
+            "height": 1095
+          },
+          "url": "/api/PDFSplit/tasks/2326e93e5ccf/crops/page_1/crop_03.png"
+        },
+        {
+          "id": 4,
+          "filename": "crop_04.png",
+          "page": 1,
+          "region": {
+            "x1": 20,
+            "y1": 921,
+            "x2": 91,
+            "y2": 1341,
+            "width": 71,
+            "height": 420
+          },
+          "url": "/api/PDFSplit/tasks/2326e93e5ccf/crops/page_1/crop_04.png"
+        },
+        {
+          "id": 5,
+          "filename": "crop_05.png",
+          "page": 1,
+          "region": {
+            "x1": 1066,
+            "y1": 1106,
+            "x2": 1930,
+            "y2": 1355,
+            "width": 864,
+            "height": 249
+          },
+          "url": "/api/PDFSplit/tasks/2326e93e5ccf/crops/page_1/crop_05.png"
+        }
+      ]
+    }
+  ]
+}

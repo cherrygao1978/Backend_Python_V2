@@ -1,0 +1,6 @@
+用户输入
+{{USER_MESSAGE}}
+
+
+基础版面识别结果如下：
+{{BASIC_LAYOUT_TEXT}}

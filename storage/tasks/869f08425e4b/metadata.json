@@ -1,0 +1,52 @@
+{
+  "task_id": "869f08425e4b",
+  "source_name": "8657B02738-05_CX1E-EU_Product_label_layout_-2025.04.29.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/869f08425e4b/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 151,
+          "y1": 65,
+          "x2": 1922,
+          "y2": 939,
+          "width": 1771,
+          "height": 874
+        },
+        {
+          "id": 2,
+          "x1": 1435,
+          "y1": 1076,
+          "x2": 1930,
+          "y2": 1354,
+          "width": 495,
+          "height": 278
+        },
+        {
+          "id": 3,
+          "x1": 132,
+          "y1": 1095,
+          "x2": 668,
+          "y2": 1308,
+          "width": 536,
+          "height": 213
+        },
+        {
+          "id": 4,
+          "x1": 1066,
+          "y1": 1096,
+          "x2": 1255,
+          "y2": 1354,
+          "width": 189,
+          "height": 258
+        }
+      ]
+    }
+  ]
+}

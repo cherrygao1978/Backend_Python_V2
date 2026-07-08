@@ -1,0 +1,110 @@
+{
+  "task_id": "6ba13173bb05",
+  "source_name": "0214M00084_V02_BAIC_J6M_product_label_drawing_20250821_1.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/6ba13173bb05/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 1499,
+          "y1": 83,
+          "x2": 1924,
+          "y2": 806,
+          "width": 425,
+          "height": 723
+        },
+        {
+          "id": 2,
+          "x1": 20,
+          "y1": 121,
+          "x2": 92,
+          "y2": 470,
+          "width": 72,
+          "height": 349
+        },
+        {
+          "id": 3,
+          "x1": 455,
+          "y1": 237,
+          "x2": 842,
+          "y2": 527,
+          "width": 387,
+          "height": 290
+        },
+        {
+          "id": 4,
+          "x1": 1091,
+          "y1": 337,
+          "x2": 1429,
+          "y2": 451,
+          "width": 338,
+          "height": 114
+        },
+        {
+          "id": 5,
+          "x1": 20,
+          "y1": 730,
+          "x2": 1957,
+          "y2": 1355,
+          "width": 1937,
+          "height": 625
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 1499,
+            "y1": 63,
+            "x2": 1924,
+            "y2": 440,
+            "width": 425,
+            "height": 377
+          },
+          "url": "/api/PDFSplit/tasks/6ba13173bb05/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 186,
+            "y1": 149,
+            "x2": 984,
+            "y2": 581,
+            "width": 798,
+            "height": 432
+          },
+          "url": "/api/PDFSplit/tasks/6ba13173bb05/crops/page_1/crop_02.png"
+        },
+        {
+          "id": 3,
+          "filename": "crop_03.png",
+          "page": 1,
+          "region": {
+            "x1": 186,
+            "y1": 589,
+            "x2": 1003,
+            "y2": 1035,
+            "width": 817,
+            "height": 446
+          },
+          "url": "/api/PDFSplit/tasks/6ba13173bb05/crops/page_1/crop_03.png"
+        }
+      ]
+    }
+  ]
+}

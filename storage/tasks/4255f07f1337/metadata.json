@@ -1,0 +1,96 @@
+{
+  "task_id": "4255f07f1337",
+  "source_name": "8657B02744-01_MAXUS_8155_Label_layout_20250205.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/4255f07f1337/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 1475,
+          "y1": 56,
+          "x2": 1930,
+          "y2": 971,
+          "width": 455,
+          "height": 915
+        },
+        {
+          "id": 2,
+          "x1": 307,
+          "y1": 123,
+          "x2": 1211,
+          "y2": 611,
+          "width": 904,
+          "height": 488
+        },
+        {
+          "id": 3,
+          "x1": 1178,
+          "y1": 703,
+          "x2": 1455,
+          "y2": 953,
+          "width": 277,
+          "height": 250
+        },
+        {
+          "id": 4,
+          "x1": 109,
+          "y1": 991,
+          "x2": 1255,
+          "y2": 1381,
+          "width": 1146,
+          "height": 390
+        },
+        {
+          "id": 5,
+          "x1": 1387,
+          "y1": 1106,
+          "x2": 1930,
+          "y2": 1354,
+          "width": 543,
+          "height": 248
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 1475,
+            "y1": 56,
+            "x2": 1939,
+            "y2": 551,
+            "width": 464,
+            "height": 495
+          },
+          "url": "/api/PDFSplit/tasks/4255f07f1337/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 134,
+            "y1": 92,
+            "x2": 1277,
+            "y2": 696,
+            "width": 1143,
+            "height": 604
+          },
+          "url": "/api/PDFSplit/tasks/4255f07f1337/crops/page_1/crop_02.png"
+        }
+      ]
+    }
+  ]
+}

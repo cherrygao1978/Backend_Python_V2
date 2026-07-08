@@ -1,0 +1,82 @@
+{
+  "task_id": "d61642de57c6",
+  "source_name": "8657B02756_GEELY_3.0_PRINT_LABEL_V02_260407.pdf_1_.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/d61642de57c6/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 1045,
+          "y1": 49,
+          "x2": 1958,
+          "y2": 956,
+          "width": 913,
+          "height": 907
+        },
+        {
+          "id": 2,
+          "x1": 248,
+          "y1": 160,
+          "x2": 799,
+          "y2": 565,
+          "width": 551,
+          "height": 405
+        },
+        {
+          "id": 3,
+          "x1": 281,
+          "y1": 646,
+          "x2": 876,
+          "y2": 932,
+          "width": 595,
+          "height": 286
+        },
+        {
+          "id": 4,
+          "x1": 126,
+          "y1": 1067,
+          "x2": 1255,
+          "y2": 1381,
+          "width": 1129,
+          "height": 314
+        },
+        {
+          "id": 5,
+          "x1": 1435,
+          "y1": 1106,
+          "x2": 1957,
+          "y2": 1354,
+          "width": 522,
+          "height": 248
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 248,
+            "y1": 165,
+            "x2": 990,
+            "y2": 612,
+            "width": 742,
+            "height": 447
+          },
+          "url": "/api/PDFSplit/tasks/d61642de57c6/crops/page_1/crop_01.png"
+        }
+      ]
+    }
+  ]
+}

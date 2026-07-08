@@ -1,0 +1,101 @@
+{
+  "task_id": "a02346255f10",
+  "source_name": "8657B02738-05_CX1E-EU_Product_label_layout_-2025.04.29.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/a02346255f10/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 151,
+          "y1": 65,
+          "x2": 1922,
+          "y2": 939,
+          "width": 1771,
+          "height": 874
+        },
+        {
+          "id": 2,
+          "x1": 1435,
+          "y1": 1076,
+          "x2": 1930,
+          "y2": 1354,
+          "width": 495,
+          "height": 278
+        },
+        {
+          "id": 3,
+          "x1": 132,
+          "y1": 1095,
+          "x2": 668,
+          "y2": 1308,
+          "width": 536,
+          "height": 213
+        },
+        {
+          "id": 4,
+          "x1": 1066,
+          "y1": 1096,
+          "x2": 1255,
+          "y2": 1354,
+          "width": 189,
+          "height": 258
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 1502,
+            "y1": 62,
+            "x2": 1945,
+            "y2": 634,
+            "width": 443,
+            "height": 572
+          },
+          "url": "/api/PDFSplit/tasks/a02346255f10/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 151,
+            "y1": 65,
+            "x2": 923,
+            "y2": 454,
+            "width": 772,
+            "height": 389
+          },
+          "url": "/api/PDFSplit/tasks/a02346255f10/crops/page_1/crop_02.png"
+        },
+        {
+          "id": 3,
+          "filename": "crop_03.png",
+          "page": 1,
+          "region": {
+            "x1": 135,
+            "y1": 485,
+            "x2": 1244,
+            "y2": 951,
+            "width": 1109,
+            "height": 466
+          },
+          "url": "/api/PDFSplit/tasks/a02346255f10/crops/page_1/crop_03.png"
+        }
+      ]
+    }
+  ]
+}

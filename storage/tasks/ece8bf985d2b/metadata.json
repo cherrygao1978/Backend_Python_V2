@@ -1,0 +1,96 @@
+{
+  "task_id": "ece8bf985d2b",
+  "source_name": "0_214_M00_07E_Label_Drawing_E0Y_FL_V03.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/ece8bf985d2b/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 121,
+          "y1": 92,
+          "x2": 836,
+          "y2": 222,
+          "width": 715,
+          "height": 130
+        },
+        {
+          "id": 2,
+          "x1": 673,
+          "y1": 111,
+          "x2": 1932,
+          "y2": 686,
+          "width": 1259,
+          "height": 575
+        },
+        {
+          "id": 3,
+          "x1": 176,
+          "y1": 655,
+          "x2": 492,
+          "y2": 1277,
+          "width": 316,
+          "height": 622
+        },
+        {
+          "id": 4,
+          "x1": 842,
+          "y1": 978,
+          "x2": 1602,
+          "y2": 1074,
+          "width": 760,
+          "height": 96
+        },
+        {
+          "id": 5,
+          "x1": 1066,
+          "y1": 1106,
+          "x2": 1930,
+          "y2": 1355,
+          "width": 864,
+          "height": 249
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 100,
+            "y1": 76,
+            "x2": 1932,
+            "y2": 686,
+            "width": 1832,
+            "height": 610
+          },
+          "url": "/api/PDFSplit/tasks/ece8bf985d2b/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 132,
+            "y1": 626,
+            "x2": 787,
+            "y2": 1277,
+            "width": 655,
+            "height": 651
+          },
+          "url": "/api/PDFSplit/tasks/ece8bf985d2b/crops/page_1/crop_02.png"
+        }
+      ]
+    }
+  ]
+}

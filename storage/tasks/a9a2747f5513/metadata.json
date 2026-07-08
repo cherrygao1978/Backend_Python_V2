@@ -1,0 +1,115 @@
+{
+  "task_id": "a9a2747f5513",
+  "source_name": "8657B02738-05_CX1E-EU_Product_label_layout_-2025.04.29_1_.pdf",
+  "dpi": 120,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 1985,
+      "height": 1404,
+      "image_url": "/api/PDFSplit/tasks/a9a2747f5513/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 151,
+          "y1": 65,
+          "x2": 1922,
+          "y2": 939,
+          "width": 1771,
+          "height": 874
+        },
+        {
+          "id": 2,
+          "x1": 1435,
+          "y1": 1076,
+          "x2": 1930,
+          "y2": 1354,
+          "width": 495,
+          "height": 278
+        },
+        {
+          "id": 3,
+          "x1": 132,
+          "y1": 1095,
+          "x2": 668,
+          "y2": 1308,
+          "width": 536,
+          "height": 213
+        },
+        {
+          "id": 4,
+          "x1": 1066,
+          "y1": 1096,
+          "x2": 1255,
+          "y2": 1354,
+          "width": 189,
+          "height": 258
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 151,
+            "y1": 65,
+            "x2": 1922,
+            "y2": 939,
+            "width": 1771,
+            "height": 874
+          },
+          "url": "/api/PDFSplit/tasks/a9a2747f5513/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 1435,
+            "y1": 1076,
+            "x2": 1930,
+            "y2": 1354,
+            "width": 495,
+            "height": 278
+          },
+          "url": "/api/PDFSplit/tasks/a9a2747f5513/crops/page_1/crop_02.png"
+        },
+        {
+          "id": 3,
+          "filename": "crop_03.png",
+          "page": 1,
+          "region": {
+            "x1": 132,
+            "y1": 1095,
+            "x2": 668,
+            "y2": 1308,
+            "width": 536,
+            "height": 213
+          },
+          "url": "/api/PDFSplit/tasks/a9a2747f5513/crops/page_1/crop_03.png"
+        },
+        {
+          "id": 4,
+          "filename": "crop_04.png",
+          "page": 1,
+          "region": {
+            "x1": 1066,
+            "y1": 1096,
+            "x2": 1255,
+            "y2": 1354,
+            "width": 189,
+            "height": 258
+          },
+          "url": "/api/PDFSplit/tasks/a9a2747f5513/crops/page_1/crop_04.png"
+        }
+      ]
+    }
+  ]
+}

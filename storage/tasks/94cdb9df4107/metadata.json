@@ -1,0 +1,96 @@
+{
+  "task_id": "94cdb9df4107",
+  "source_name": "0_214_M00_07E_Label_Drawing_E0Y_FL_V03.pdf",
+  "dpi": 300,
+  "page_count": 1,
+  "pages": [
+    {
+      "page": 1,
+      "width": 4961,
+      "height": 3508,
+      "image_url": "/api/PDFSplit/tasks/94cdb9df4107/pages/1/image",
+      "regions": [
+        {
+          "id": 1,
+          "x1": 308,
+          "y1": 236,
+          "x2": 2086,
+          "y2": 548,
+          "width": 1778,
+          "height": 312
+        },
+        {
+          "id": 2,
+          "x1": 1685,
+          "y1": 283,
+          "x2": 4824,
+          "y2": 1710,
+          "width": 3139,
+          "height": 1427
+        },
+        {
+          "id": 3,
+          "x1": 547,
+          "y1": 1643,
+          "x2": 1225,
+          "y2": 3187,
+          "width": 678,
+          "height": 1544
+        },
+        {
+          "id": 4,
+          "x1": 2109,
+          "y1": 2448,
+          "x2": 3998,
+          "y2": 2679,
+          "width": 1889,
+          "height": 231
+        },
+        {
+          "id": 5,
+          "x1": 2671,
+          "y1": 2766,
+          "x2": 4819,
+          "y2": 3385,
+          "width": 2148,
+          "height": 619
+        }
+      ]
+    }
+  ],
+  "last_crops": [
+    {
+      "page": 1,
+      "crops": [
+        {
+          "id": 1,
+          "filename": "crop_01.png",
+          "page": 1,
+          "region": {
+            "x1": 262,
+            "y1": 151,
+            "x2": 4824,
+            "y2": 1895,
+            "width": 4562,
+            "height": 1744
+          },
+          "url": "/api/PDFSplit/tasks/94cdb9df4107/crops/page_1/crop_01.png"
+        },
+        {
+          "id": 2,
+          "filename": "crop_02.png",
+          "page": 1,
+          "region": {
+            "x1": 347,
+            "y1": 1553,
+            "x2": 1977,
+            "y2": 3187,
+            "width": 1630,
+            "height": 1634
+          },
+          "url": "/api/PDFSplit/tasks/94cdb9df4107/crops/page_1/crop_02.png"
+        }
+      ]
+    }
+  ]
+}
